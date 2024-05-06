@@ -21,4 +21,4 @@ Khác với tấn công về tầng ứng dụng, DNS sẽ có cách thức khá
 
 Mục đích chính của các cuộc tấn công này đều nhằm vào dữ liệu người dùng. 
 
-P/s: phần 2 sẽ là tiêu đề "DucNorth đã lấy kênh tiktok của 1 user với 28,9k follow như thế nào?"
+
